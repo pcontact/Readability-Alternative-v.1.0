@@ -1,0 +1,25 @@
+{
+  "name": "readability-alternative-1.0",
+  "version": "1.0.0",
+  "description": "A robust, configurable alternative to Readability.js for extracting main content from web pages, supporting Node.js and browser environments.",
+  "main": "src/Readability.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test/node-test.js"
+  },
+  "keywords": [
+    "readability",
+    "content-extraction",
+    "web-scraping",
+    "nodejs",
+    "jsdom",
+    "browser",
+    "chrome-extension",
+    "markdown-output"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "jsdom": "^22.1.0"
+  }
+}

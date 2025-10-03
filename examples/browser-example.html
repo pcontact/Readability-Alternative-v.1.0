@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Browser Example</title>
+  <script type="module">
+    import Readability from '../src/Readability.js';
+    document.addEventListener("DOMContentLoaded", () => {
+      const reader = new Readability(document, { minTextLength: 60 });
+      const article = reader.parse();
+      console.log(article.textContent);
+    });
+  </script>
+</head>
+<body>
+  <article>
+    <h1>Example Article</h1>
+    <p>This is a sample paragraph for testing Readability-Alternative 1.0.</p>
+  </article>
+</body>
+</html>
